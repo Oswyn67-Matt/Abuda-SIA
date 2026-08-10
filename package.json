@@ -1,0 +1,26 @@
+{
+  "name": "abuda.sia",
+  "version": "1.0.0",
+  "description": "Exercise Activities",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oswyn67-Matt/Abuda-SIA.git"
+  },
+  "keywords": [
+    "sia",
+    "activity"
+  ],
+  "author": "Matt Oswyn Abuda",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Oswyn67-Matt/Abuda-SIA/issues"
+  },
+  "homepage": "https://github.com/Oswyn67-Matt/Abuda-SIA#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
