@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/Oswyn67-Matt/Abuda-SIA#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mysql2": "^3.24.2"
   }
 }

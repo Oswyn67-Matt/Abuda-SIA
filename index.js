@@ -1,11 +1,11 @@
+// Package imports
 const express = require('express');
-const app = express();
+
+// Server setup
+const server = express();
 const port = 3000;
-
-app.get('/', (req, res) => {
-  res.send('Hello, World!');
+const hostname = "192.168.2.43";
+server.listen(port, hostname, () => {
+  console.log("Server is running: ${hostname:port}")
 });
 
-app.listen(port, () => {
-  console.log(`Server is running on http://localhost:${port}`);
-});
